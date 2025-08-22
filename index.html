@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ទំព័រដើម</title>
+    <link rel="stylesheet" href="./style/home.css" />
+    <link rel="stylesheet" href="./style/header.css" />
+    <link rel="icon" href="../img/lo1.png" type="image/png" sizes="16x16" />
+    <link rel="stylesheet" href="./js/home.js" />
+    <link rel="stylesheet" href="./js/scroll.js" />
+    <link rel="stylesheet" href="./style/footer.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img src="./img/lo1.png" alt="logo" />
+        <p id="title1">វត្តឧណ្ណាលោម</p>
+        <p id="title2">Unnalom Pagoda</p>
+      </div>
+      <div class="menu">
+        <ul>
+          <li>
+            <a href="./index.html">ទំព័រដើម</a>
+          </li>
+          <li>
+            <a href="#">អំពីវត្ដ ↓</a>
+            <div class="drop">
+              <ul class="dropdown">
+                <li>
+                  <a href="./code/about.html">ប្រវិត្ដវត្ដសង្ខេប</a>
+                </li>
+                <li><a href="./code/king.html">ជីវប្រវិត្ដសម្ដេចសង្ខេប</a></li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <a href="#services">ព័ត័៍មាន និងព្រឹត្ដិការណ៏ ↓</a>
+            <div class="drop">
+              <ul class="dropdown">
+                <li><a href="./code/infor.html">ព័ត៌មានថ្មីៗ</a></li>
+                <li><a href="./code/news.html">សេចក្ដីជូនដំណឺង</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="hover">
+            <a href="#contact">បណ្ដំុឯកសារ ↓</a>
+            <div class="drop">
+              <ul class="dropdown">
+                <li><a href="./code/pic.html">ឯកសាររូបភាព</a></li>
+                <li><a href="./code/vd.html">ឯកសារវិដេអូ</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="./code/contact.html">ទំនាក់ទំនង</a></li>
+        </ul>
+      </div>
+      <div class="log">
+        <img src="./img/lo.png" alt="" />
+      </div>
+    </header>
+    <div class="slider">
+      <div class="slides active">
+        <img src="./slid/image1.jpg" alt="Image 1" />
+        <div class="caption">ព្រះមន្ត្រីសង្ឃ និងព្រះសង្ឃ វត្តឧណ្ណាលោម។</div>
+      </div>
+      <div class="slides">
+        <img src="./slid/image2.jpg" alt="Image 2" />
+        <div class="caption">
+          លោក CHRIS LARSEN និងលោកជំទាវ LYNA LAM
+          ស្ថាបនិកមូលនិធិព្រះពុទ្ធសាសនាខ្មែរ ព្រមទាំងក្រុមគ្រួសារ
+          បានអញ្ជើញទស្សនកិច្ចមកកាន់វត្តឧណ្ណាលោម
+          និងបានសំណេះសំណាលជាសម្តេចព្រះមហាអរិយវង្សបណ្ឌិត យ៉ន សេង យៀត ព្រះចៅអធិការ
+          ស្តីពីវឌ្ឍនភាពវត្តអារាម និងព្រះពុទ្ធសាសនា។
+        </div>
+      </div>
+      <div class="slides">
+        <img src="./slid/image3.jpg" alt="Image 3" />
+        <div class="caption">
+          ក្បួនធម្មយាត្រាព្រះសង្ឃចំនួន ៥០០០ អង្គ ដោយថ្មើជើង
+          ចេញពីវត្តបទុមវតីរាជវរារាម ទៅកាន់មុខវត្តឧណ្ណាលោម
+          កន្លែងប្រារព្ធបដិបត្តិសមាធិ កាលពីរសៀលថ្ងៃទី ២៧ ខែឧសភា ឆ្នាំ២០២៤។
+        </div>
+      </div>
+      <div class="slides">
+        <img src="./slid/image4.jpg" alt="Image 4" />
+        <div class="caption">
+          ព្រះសង្ឃ​និងពុទ្ធបរិស័ទមកពីប្រទេសឥណ្ឌា​ ដឹក​នាំដោយ​ Phikkhu Kakruna
+          Budhi
+          និមន្តអញ្ជេីញចូលក្រាបថ្វាយបង្គំសំណេះសំណាល​សួរសុខទុក្ខ​សម្តេច​ព្រះមហាអរិយវង្ស​
+          បណ្ឌិត​ យ៉ន​ សេង​ យៀត។ ​ឆ្លៀតក្នុងឱកាសនេះដែរ​ សម្តេច​ព្រះចៅអធិការ​
+          ក៏បាននាំទៅទស្សនាប្រាសាទបុរាណ​ មានឈ្មោះថា​ ប្រាសាទពោធិលោម​
+          ដែលស្ថិតនៅក្នុងវត្តឧណ្ណាលោម។
+        </div>
+      </div>
+      <div class="progress-bar">
+        <div class="progress"></div>
+      </div>
+    </div>
+    <script>
+      let slideIndex = 0;
+      let slideInterval;
+
+      function showSlide(index) {
+        const slides = document.querySelectorAll(".slides");
+        const progress = document.querySelector(".progress");
+        slides.forEach((slide) => {
+          slide.classList.remove("active");
+          const caption = slide.querySelector(".caption");
+          caption.style.animation = "none";
+        });
+        slideIndex = (index + slides.length) % slides.length;
+        slides[slideIndex].classList.add("active");
+        const activeCaption = slides[slideIndex].querySelector(".caption");
+        setTimeout(() => {
+          activeCaption.style.animation = "caption-slide 4s linear forwards";
+        }, 50);
+        progress.style.transition = "none";
+        progress.style.width = "0";
+        setTimeout(() => {
+          progress.style.transition = "width 4s linear";
+          progress.style.width = "100%";
+        }, 50);
+      }
+      function autoSlide() {
+        slideInterval = setInterval(() => showSlide(slideIndex + 1), 4000);
+      }
+      function stopSlide() {
+        clearInterval(slideInterval);
+      }
+      document.addEventListener("DOMContentLoaded", () => {
+        const slider = document.querySelector(".slider");
+        showSlide(slideIndex);
+        autoSlide();
+        slider.addEventListener("mouseover", stopSlide);
+        slider.addEventListener("mouseout", autoSlide);
+      });
+    </script>
+    <div class="container">
+      <h1>អំពីវត្ដ</h1>
+      <div class="content">
+        <div class="item">
+          <img src="./img/logo1.png" alt="Person" class="image" />
+        </div>
+        <div class="item">
+          <img src="./img/logo PNG.png" alt="Logo" class="image" />
+        </div>
+      </div>
+      <div class="text">
+        <ul></ul>
+      </div>
+    </div>
+    <div class="menu-container">
+      <div class="menu-column">
+        <h3 class="big">មាតិការ</h3>
+        <ul>
+          <li>
+            <ul>
+              <li><span class="sub-icon">🗨️</span> ប្រតិបត្តិ</li>
+              <li><span class="sub-icon">📌</span> ផែនការជាតិ</li>
+              <li><span class="sub-icon">📌</span> សកម្មភាព</li>
+              <li><span class="sub-icon">📌</span> កម្មវិធី</li>
+              <li><span class="sub-icon">📌</span> គម្រោង</li>
+              <li><span class="sub-icon">📌</span> ប្រព័ន្ធស៊ីបស៊ីរ</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <div class="menu-column">
+        <h3 class="big">វត្តឧណ្ណាលោម</h3>
+        <ul>
+          <li><span class="sub-icon">📌</span> សារលីសង្សាអចិន្ត្រៃយ៍</li>
+          <li><span class="sub-icon">📌</span> របាយការណ៍</li>
+          <li><span class="sub-icon">📌</span> សេចក្ដីណែនាំ</li>
+        </ul>
+      </div>
+      <div class="menu-column">
+        <h3 class="big">Unnalom Pagoda</h3>
+        <ul>
+          <li><span class="sub-icon">📌</span> កំណត់សេចក្តីថ្មីៗ</li>
+          <li><span class="sub-icon">📌</span> ឯកសារអានបន្ថែម</li>
+          <li><span class="sub-icon">📌</span> សេចក្ដីផ្សាយ</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pic">
+      <li>
+        <div class="video-container">
+          <video controls poster="../slid/28620241545front.jpg"  preload="metadata">
+            <source src="./video/003.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <p>
+          សម្តេចព្រះមហាអរិយវង្ស បណ្ឌិត យ៉ន សេងយៀត នាមឆាយា សីល​សំវរោ
+          ត្រូវបានតែងតាំងជាព្រះចៅអធិការ​វត្តឧណ្ណាលោម
+          បន្តព្រះសម្តេចព្រះអគ្គមហាសង្ឃរាជ ទេព វង្ស។
+          នេះ​បើតាម​ប្រកាសនីយប័ត្រ​តែងតាំងពី​សំណាក់សម្តេចព្រះពោធិវ័ង្ស អំ លីមហេង
+          សម្តេចព្រះសង្ឃនាយកស្តីទី និង​មានការឯកភាពពី​លោក ចាយ បូរិន
+          រដ្ឋមន្ត្រីក្រសួងធម្មការ​ និង​សាសនា កាលពីថ្ងៃទី​២៤ ខែមិថុនា។
+        </p>
+      </li>
+    </div>
+    <div class="blog-section">
+      <h2>ព័ត៌មាន និងព្រឹត្ដិការណ៏</h2>
+      <div class="blog-container">
+        <div class="blog-item">
+          <img src="./blogs/blog1.jpg" alt="Blog 1" />
+          <h3>បុណ្យចម្រើនព្រះជន្ម និងឆ្លងសមិទ្ធផលនានា​ វត្តកច្ឆបបព៌ត</h3>
+          <p class="content">
+            សម្តេចព្រះមហាអរិយវង្ស​ បណ្ឌិត​ យ៉ន​​ សេង យៀត​
+            ព្រះចៅអធិការវត្តឧណ្ណាលោម
+            បាននិមន្តសម្តែងព្រះធម៌ក្នុងកម្មវិធីបុណ្យចម្រើនព្រះជន្ម​​
+            លោកម្ចាស់​សីលសំវរត្ថេរោ​ នៅ ច័ន្ទវាសនា​
+            និងលោកគ្រូសូធ្យទាំងពីរព្រះអង្គ​​ ព្រមទាំងឆ្លងសមិទ្ធផលនានា​
+            ក្នុងបរិវេណវត្តកច្ឆបបព៌ត (ហៅវត្តភ្នំអណ្តើក)​ ស្ថិតក្នុងភូមិក្រពើជើង
+            ឃុំភ្នំសំពៅ​ ស្រុកបាណន់​ ខេត្តបាត់ដំបង។ សូមប្រគេនពរលោកម្ចាស់​
+            បានសមប្រកបនឹងពុទ្ធពរ៤​ អាយុ​ វណ្ណៈ​ សុខៈ​ ពលៈ​ កុំបីឃ្លៀងឃ្លាតឡេីយ។
+          </p>
+          <p class="date">
+            ថ្ងៃអាទិត្យ ៦ រោច ខែបុស្ស ឆ្នាំរោង ឆស័ក ពុទ្ធសករាជ ២៥៦៨
+          </p>
+          <button class="read-more">Read More</button>
+        </div>
+        <div class="blog-item">
+          <img src="./blogs/blog2.jpg" alt="Blog 2" />
+          <h3>ព្រះសង្ឃ​និងពុទ្ធបរិស័ទមកពីប្រទេសឥណ្ឌា។</h3>
+          <p class="content">
+            ថ្វាយបង្គំសំណេះសំណាល​សួរសុខទុក្ខ​សម្តេច​ព្រះមហាអរិយវង្ស​ បណ្ឌិត​
+            យ៉ន​ សេង​ យៀត។ ​ឆ្លៀតក្នុងឱកាសនេះដែរ​ សម្តេច​ព្រះចៅអធិការ​
+            ក៏បាននាំទៅទស្សនាប្រាសាទបុរាណ​ មានឈ្មោះថា​ ប្រាសាទពោធិលោម​
+            ដែលស្ថិតនៅក្នុងវត្តឧណ្ណាលោម។
+          </p>
+          <p class="date">
+            ថ្ងៃអាទិត្យ ៦រោច ខែបុស្ស ឆ្នាំរោង ឆស័ក ពុទ្ធសករាជ ២៥៦៨
+          </p>
+          <button class="read-more">Read More</button>
+        </div>
+
+        <div class="blog-item">
+          <img src="./blogs/blog3.jpg" alt="Blog 3" />
+          <h3>លោកជំទាវ បណ្ឌិត ដេវយ៉ានី ខូប្រាហ្គាដេ</h3>
+          <p class="content">
+            លោកជំទាវ បណ្ឌិត ដេវយ៉ានី ខូប្រាហ្គាដេ
+            ឯកអគ្គរាជទូតឥណ្ឌាប្រចាំព្រះរាជាណាចក្រកម្ពុជា និងសហការី
+            បានអញ្ជើញថ្វាយបង្គំនិងថ្វាយទេយ្យទានចំពោះសម្តេចព្រះមហាអរិយវង្ស បណ្ឌិត
+            យ៉ន សេង យៀត ព្រះចៅអធិការវត្តឧណ្ណាលោម
+            ដើម្បីឧទ្ទិសកុសលជូនដល់អ្នកម្តាយរបស់លោកជំទាវដែលបានទទួលមរណៈភាព
+            ក្នុងពេលថ្មីៗនេះ។
+            សូមបដិសន្ធិវិញ្ញាណរបស់ម្តាយលោកជំទាវបានសោយសុខក្នុងសុគតិភពកុំបីឃ្លៀងឃ្លាតឡើយ។
+          </p>
+          <p class="date">
+            ថ្ងៃសៅរ៍ ១៥ រោច ខែកត្តិក ឆ្នាំរោង ឆស័ក ពុទ្ធសករាជ ២៥៦៨
+          </p>
+          <button class="read-more">Read More</button>
+        </div>
+        <div class="blog-item">
+          <img src="./blogs/blog4.jpg" alt="Blog 4" />
+          <h3>សម្ដេចមហាមន្ត្រី គុយ សុផល</h3>
+          <p class="content">
+            សម្ដេចមហាមន្ត្រី គុយ សុផល ឧបនាយករដ្ឋមន្ត្រី
+            រដ្ឋមន្ត្រីក្រសួងព្រះបរមរាជវាំង
+            ប្រធានគណៈកម្មាធិការជាតិរៀបចំបុណ្យជាតិ-អន្តរជាតិ និង ឯកឧត្តម ឈិន
+            តំណាងសាលាក្រុងរាជធានីភ្នំពេញ និងតំណាងធនាគារជាតិនៃកម្ពុជា
+            បានអញ្ជើញចុះត្រួតពិនិត្យទីតាំង​ និងពិភាក្សាការត្រៀមលក្ខណ:​
+            រៀបចំ​ប្រារព្ធពិធីបុណ្យឆ្លង អគារវិទ្យាស្ថានអភិរក្សសាស្ត្រាស្លឹករឹត
+            និងមហាកុដិសម្តេចព្រះមហាសង្ឃរាជ ជួន ណាត នាថ្ងៃខាងមុខ។
+          </p>
+          <p class="date">
+            ថ្ងៃសុក្រ ៤រោច ខែបុស្ស ឆ្នាំរោង ឆស័ក ពុទ្ធសករាជ ២៥៦៨
+          </p>
+          <button class="read-more">Read More</button>
+        </div>
+        <div class="blog-item">
+          <img src="./blogs/blog5.jpg" alt="Blog 4" />
+          <h3>សម្តេច​ព្រះ​មហា​អរិយវង្ស​ បណ្ឌិត​ យ៉ន​ សេង​ យៀត​</h3>
+          <p class="content">
+            សម្តេច​ព្រះ​មហា​អរិយវង្ស​ បណ្ឌិត​ យ៉ន​ សេង​ យៀត​
+            ព្រះ​ចៅ​អធិការ​វត្ត​ឧណ្ណាលោម​
+            និមន្តចូលរួមពិធីបេីកពិធីសូត្រព្រះត្រៃបិដកអន្តរជាតិលើកទី១៩​
+            នៅរដ្ឋពីហា ដែនដីពុទ្ធគយា នៃសាធារណៈរដ្ឋឥណ្ឌា។
+          </p>
+          <p class="date">
+            ថ្ងៃចន្ទ ២កើត ខែមិគសិរ ឆ្នាំរោង ឆស័ក ពុទ្ធសករាជ ២៥៦៨ ត្រូវនឹងថ្ងៃទី២
+            ខែធ្នូ ឆ្នាំ២០២៤
+          </p>
+          <button class="read-more">Read More</button>
+        </div>
+        <div class="blog-item">
+          <img src="./blogs/blog6.jpg" alt="Blog 4" />
+          <h3>ឧកញ៉ា ឃ្នួរ ម៉ាត់ សា</h3>
+          <p class="content">
+            ឧកញ៉ា ឃ្នួរ ម៉ាត់ សា មេដឹកនាំសហគមន៍ឥស្លាមក្រុមកនអ៉ីម៉ាំសាន់កម្ពុជា
+            (ខេត្តកំពង់ឆ្នាំង) បានអញ្ជើញសាកសួរសុខទុក្ខ និងប្រគេនទេយ្យទានចំពោះ
+            សម្តេចព្រះមហាអរិយវង្ស បណ្ឌិត យ៉ន សេង យៀត ព្រះចៅអធិការវត្តឧណ្ណាលោម
+            នាឱកាសបុណ្យកាន់បិណ្ឌ និងភ្ជុំបិណ្ឌ។ សូមលោកឧកញ៉ា
+            ទទួលបានសេចក្តីសុខចម្រើន សុខភាពល្អបរិបូណ៌!!!
+          </p>
+          <p class="date">
+            ថ្ងៃសៅរ៍ ១១ រោច ខែភទ្របទ ឆ្នាំរោង ឆស័ក ពុទ្ធសករាជ ២៥៦៨
+            ត្រូវនឹងថ្ងៃទី២៨ ខែកញ្ញា ឆ្នាំ២០២៤
+          </p>
+          <button class="read-more">Read More</button>
+        </div>
+        <div class="blog-item">
+          <img src="./blogs/blog7.jpg" alt="Blog 4" />
+          <h3>សមាជិកនៃក្រុមព្រឹទ្ធនារី និងញាតិព្រះធម៌</h3>
+          <p class="content">
+            សមាជិកនៃក្រុមព្រឹទ្ធនារី និងញាតិព្រះធម៌ បានអញ្ជើញប្រគេនទេយ្យទាន
+            និបវរណាបច្ច័យបួនចំពោះសម្តេចព្រះចៅអធិការ។
+            សូមញាតិញោមបានសមប្រកបដោយពុទ្ធពរ៤ ប្រការគឺអាយុ វណ្ណៈ សុខៈ និងពលៈ
+            កុំបីឃ្លៀងឃ្លាតឡើយ។
+          </p>
+          <p class="date">
+            ថ្ងៃព្រហស្បតិ៍ ២រោច ខែភទ្របទ ឆ្នាំរោង ឆស័ក ព.ស. ២៥៦៨
+            ត្រូវនឹងថ្ងៃទី១៩ខែកញ្ញា ឆ្នាំ ២០២៤
+          </p>
+          <button class="read-more">Read More</button>
+        </div>
+      </div>
+    </div>
+    <div class="visite">
+      <h1>ទស្សនាវត្ដឧណ្ដាលេាម</h1>
+      <div class="video-visite">
+        
+        <iframe
+          src="./video/002.mp4"  preload="metadata"
+          frameborder="0"
+        ></iframe>
+       
+      </div>
+      <div class="image">
+        <img src="./img/image.png" alt="Cambodia" />
+      </div>
+    </div>
+    <script>
+      document.querySelectorAll(".read-more").forEach((button) => {
+        button.addEventListener("click", (event) => {
+          const content =
+            event.target.previousElementSibling.previousElementSibling;
+          if (content.style.whiteSpace === "normal") {
+            content.style.whiteSpace = "nowrap";
+            content.style.maxHeight = "60px";
+            event.target.innerText = "Read More";
+          } else {
+            content.style.whiteSpace = "normal";
+            content.style.maxHeight = "none";
+            event.target.innerText = "Read Less";
+          }
+        });
+      });
+      const wrapper = document.querySelector(".itmage-wrapper");
+    </script>
+    <div class="gallery-container">
+      <h2>ព្រះមហាចេតិយ ទេព វង្ស នៃព្រះរាជាណាចក្រកម្ពុជា</h2>
+      <div class="gallery">
+        <div class="image-wrapper">
+          <img src="./img/wat/a2.jpg" alt="Angkor Wat" />
+          <img src="./img/wat/a5.jpg" alt="Beach" />
+          <img src="./img/wat/a8.jpg" alt="Island" />
+          <img src="./img/wat/a7.jpg" alt="Wat 4" />
+          <img src="./img/wat/b2.jpg" alt="Wat 5" />
+          <img src="./img/wat/a4.jpg" alt="Wat 6" />
+        </div>
+      </div>
+    </div>
+    <h2 class="bt">ប្រាសាទពោធិលោម</h2>
+    <div class="photo-grid">
+      <img src="./img/wat/b1.jpg" alt="Picture 1" />
+      <img src="./img/wat/b4.jpg" alt="Picture 1" />
+      <img src="./img/wat/b5.jpg" alt="Picture 1" />
+      <img src="./img/wat/b6.jpg" alt="Picture 1" />
+    </div>
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section logo">
+          <img src="./img/logo PNG.png" alt="Wat Unnalom logo" />
+          <p class="title">វត្តឧណ្ណាលោម</p>
+          <p class="title">Unnalom Pagoda</p>
+        </div>
+
+        <div class="footer-section contact">
+          <p><strong>ទំនាក់ទំនង:</strong></p>
+          <p>📞 +855 77 66 00 72</p>
+          <p>📞 +855 93 66 00 72</p>
+          <p>📧 watunalom.gov.kh / watunalom&gmail.com</p>
+          <p>
+            📍, Cambodia Samdach Sothearos Phnom Penh, Preah Ang Eng St. (13),
+          </p>
+        </div>
+        <div class="footer-section social">
+          <p>បណ្តាញសង្គម</p>
+          <div class="icons">
+            <a href="#"><img src="./icon/fb.png" alt="Facebook" /></a>
+            <a href="#"><img src="./icon/tele.png" alt="Telegram" /></a>
+            <a href="#"><img src="./icon/youtube.png" alt="YouTube" /></a>
+            <a href="#"><img src="./icon/ig.png" alt="Instagram" /></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>©2025 Wat Unnalom, All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
